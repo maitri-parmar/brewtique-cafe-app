@@ -9,7 +9,7 @@ const Orders = () => {
   const { user } = useContext(CartContext);
 
   useEffect(() => {
-    fetch(`http://localhost:5000/api/orders/${user}`)
+    fetch(`/api/orders/${user}`)
       .then(res => res.json())
       .then(data => setOrders(data));
   }, [user]);

@@ -9,7 +9,7 @@ const Menu = () => {
   const { addToCart } = useContext(CartContext);
 
   useEffect(() => {
-    fetch('http://localhost:5000/api/menu')
+    fetch('/api/menu')
       .then(res => res.json())
       .then(data => setItems(data));
   }, []);

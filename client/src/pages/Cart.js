@@ -14,7 +14,7 @@ const Cart = () => {
   const totalPrice = cart.reduce((sum, item) => sum + item.price, 0);
 
   const placeOrder = () => {
-    fetch('http://localhost:5000/api/orders', {
+    fetch('/api/orders', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ user, items: cart })
